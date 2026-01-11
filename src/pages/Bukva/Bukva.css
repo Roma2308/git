@@ -1,0 +1,43 @@
+.meals-page {
+  min-height: 100vh;
+  padding: 40px;
+  color: white;
+  text-align: center;
+}
+
+.meals-page h1 {
+  font-size: 40px;
+  margin-bottom: 30px;
+  color: #ff7b00;
+  font-weight: 600;
+}
+
+.meals-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 30px;
+}
+
+.meal-card {
+  padding: 15px;
+  border-radius: 10px;
+  transition: 0.25s;
+}
+
+.meal-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 6px 20px rgba(255, 132, 0, 0.3);
+}
+
+.meal-card img {
+  width: 100%;
+  height: 190px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+.meal-card h3 {
+  margin-top: 12px;
+  font-size: 20px;
+  color: #ffa54d;
+}

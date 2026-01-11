@@ -1,0 +1,40 @@
+.head-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 5px 100px;
+    max-width: 100%;
+    height: 100px;
+}
+.trio{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    .btn-1{
+        width: 90px;
+        height: 40px;
+        border-radius: 10px;
+        background-color: crimson;
+        border: none;
+        color: white;
+    }
+    .btn-2{
+        width: 80px;
+        height: 40px;
+        border-radius: 10px;
+        background-color: transparent;
+        color: white;
+        border: none;
+    }
+    .btn-2:hover{
+        background-color: crimson;
+    }
+    input{
+        width: 130px;
+        height: 30px;
+        background-color: white;
+        border-radius: 10px;
+        padding: 5px 10px;
+        font-size: 15px;
+    }
+}

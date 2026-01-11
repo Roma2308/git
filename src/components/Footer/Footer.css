@@ -1,0 +1,91 @@
+.footer {
+  color: white;
+  padding: 40px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.footer-left p {
+  margin: 2px 0;
+  font-size: 15px;
+  opacity: 0.9;
+}
+
+.footer-center {
+  text-align: center;
+}
+
+.socials-title {
+  margin-bottom: 5px;
+  font-size: 15px;
+}
+
+.social-icons {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+.social {
+  display: inline-block;
+  width: 24px;
+  height: 24px;
+  background: white;
+  border-radius: 4px;
+  color: black;
+  font-size: 14px;
+  font-weight: bold;
+  text-align: center;
+  line-height: 24px;
+}
+
+.brands {
+  display: flex;
+  gap: 16px;
+  margin-top: 10px;
+  font-size: 20px;
+  font-weight: 600;
+}
+
+.cocktail {
+  color: #ff7a1a;
+}
+
+.audio {
+  color: #ff3a3a;
+}
+
+.sports {
+  color: #34c759;
+}
+
+
+
+.social-img {
+  width: 24px;
+  height: 24px;
+  object-fit: contain;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+
+.footer-right {
+  display: flex;
+  align-items: center;    
+  gap: 5px;              
+  text-decoration: none;
+}
+
+.footer-right .top-links {
+  display: flex;
+  gap: 20px;             
+}
+
+.footer-right .bottom-link {
+  text-align: center;    
+}

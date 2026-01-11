@@ -1,0 +1,26 @@
+.search-container {
+  text-align: center;
+  padding: 40px 0;
+}
+
+.search-title {
+  color: white;
+  font-size: 26px;
+  margin-bottom: 20px;
+  font-weight: 600;
+}
+
+.letters-wrapper {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 14px;
+}
+
+.letter-link {
+  font-size: 22px;
+  color: #ff7a1a;
+  text-decoration: none;
+  transition: 0.2s;
+}
+

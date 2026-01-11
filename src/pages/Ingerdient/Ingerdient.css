@@ -1,0 +1,49 @@
+.ingredient-container {
+  text-align: center;
+  padding: 100px 20px; /* увеличено, чтобы стрелки помещались */
+}
+
+.image-wrapper {
+  position: relative;
+  display: inline-block;
+}
+
+.ingredient-image {
+  width: 200px;
+  height: 200px;
+  object-fit: contain;
+}
+
+/* Стрелки */
+.arrow {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 40px;
+  height: 40px;
+  cursor: pointer;
+  z-index: 10;
+}
+
+.left-arrow {
+  left: -60px; /* сдвиг влево */
+}
+
+.right-arrow {
+  right: -60px; /* сдвиг вправо */
+}
+
+.ingredient-info {
+  max-width: 500px;
+  margin: 20px auto 0;
+}
+
+.ingredient-title {
+  font-size: 24px;
+  margin-bottom: 10px;
+}
+
+.ingredient-description {
+  font-size: 16px;
+  color: #555;
+}
